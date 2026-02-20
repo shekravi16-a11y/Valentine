@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background-color: #ffe6f0;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      margin: 100px auto;
+      width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #yesBtn {
+      background-color: hotpink;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: lightgray;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Will you be my Valentine? 💖</h2>
+    <button id="yesBtn" onclick="yesClicked()">Yes</button>
+    <button id="noBtn" onmouseover="moveButton()">No</button>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = "<h1>YAYYY 💕</h1>";
+    }
+
+    function moveButton() {
+      const button = document.getElementById("noBtn");
+      button.style.top = Math.random() * window.innerHeight + "px";
+      button.style.left = Math.random() * window.innerWidth + "px";
+    }
+  </script>
+</body>
+</html>
